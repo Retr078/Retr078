@@ -1,9 +1,12 @@
 <div align="center">
 
 <img src="koi/koi.gif" width="256" alt="My koi" />
+[![GitHub Streak](https://demolab.com)](https://git.io/streak-stats)
+[![Activity Graph](https://workers.dev)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![GitHub Stats](https://gitshine.com)](https://gitshine.com)
 
 
-<img src="imgs/croped cyber.gif" alt="Masterhead Image" style="width:100%; height:auto;">
+<!-- <img src="imgs/croped cyber.gif" alt="Masterhead Image" style="width:100%; height:auto;"> -->
 
 </div>
 
