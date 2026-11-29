@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="koi/koi-cropped.gif" width="256" alt="My koi" />
+<img src="koi/koi-cropped.gif" width="356" alt="My koi" />
 
 </div>
 
