@@ -1,15 +1,7 @@
 <div align="center">
 
 <img src="koi/koi.gif" width="256" alt="My koi" />
-<!-- 1. Streak card -->
-<img src="https://streak-stats.demolab.com/?user=Retr078&theme=dark" alt="GitHub streak" />
 
-<!-- 2. 31-day activity graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Retr078&theme=github-compact" alt="Activity graph" />
-
-<!-- 3. Stats card (commits, PRs, stars, issues) -->
-<img src="https://github-readme-stats.vercel.app/api?username=Retr078&show_icons=true&theme=dark" alt="GitHub stats" />
-<!-- <img src="imgs/croped cyber.gif" alt="Masterhead Image" style="width:100%; height:auto;"> -->
 </div>
 
 # 💾 Christofer G. Pinheiro [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christofer-gabriel-pinheiro-a3b4b11a3/) 
