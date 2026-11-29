@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="koi/koi.gif" width="256" alt="My koi" />
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact)
+
 
 
 
