@@ -45,8 +45,6 @@ From the first idea to the shipped product, I make sure it looks good and works 
 
 <img src="assets/waterline.svg" width="720" alt="" />
 
-## Activity
 
-<img src="https://raw.githubusercontent.com/Retr078/Retr078/output/github-snake.svg" alt="Contribution graph with a snake eating the commits" />
 
 </div>
