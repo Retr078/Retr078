@@ -1,8 +1,4 @@
-<div align="center">
 
-<img src="koi/koi-cropped.gif" width="356" alt="My koi" />
-
-</div>
 
 # 💾 Christofer G. Pinheiro [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christofer-gabriel-pinheiro-a3b4b11a3/) 
 
@@ -10,6 +6,12 @@
 
 Hi there! I'm Chris, a front-end software developer who loves making beautiful and user friendly websites and mobile apps for your brand and company. From the first idea to the final product, I handle everything to make sure your project not only looks great but also works great! Let's create something amazing together! 
 [Contact Me](mailto:cgpin78@outlook.com)
+
+<div align="center">
+
+<img src="koi/koi-cropped.gif" width="356" alt="My koi" />
+
+</div>
 
 #
 
