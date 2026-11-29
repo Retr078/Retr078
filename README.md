@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src="koi/koi.gif" width="256" alt="My koi" />
-
-<img src="https://raw.githubusercontent.com/Retr078/Retr078/output/github-snake.svg" alt="snake" />
+<p align="center">
+  <img src="koi/koi.gif" width="160" alt="My koi" /><br />
+  <img src="https://raw.githubusercontent.com/Retr078/Retr078/output/github-snake.svg" alt="snake" />
+</p>
 <!-- <img src="imgs/croped cyber.gif" alt="Masterhead Image" style="width:100%; height:auto;"> -->
 </div>
 
