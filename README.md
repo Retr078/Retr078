@@ -1,20 +1,7 @@
 <div align="center">
 
-<p align="center">
-  <img src="koi/koi.gif" width="256" alt="My koi" />
-</p>
-
-<p align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://workers.dev" alt="Activity Graph" />
-</p>
-
-<p align="center">
-  <img src="https://gitshine.com" alt="GitHub Stats" />
-</p>
+<img src="koi/koi.gif" width="256" alt="My koi" />
+![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact)
 
 
 
