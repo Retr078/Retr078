@@ -9,7 +9,7 @@ Hi there! I'm Chris, a front-end software developer who loves making beautiful a
 
 
 
-#
+
 <div align="center">
 
 <img src="koi/koi-cropped.gif" width="356" alt="My koi" />
